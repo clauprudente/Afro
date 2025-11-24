@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Museu Afro Digital — Memória Africana e Afro-Brasileira</title>
+    <meta
+      name="description"
+      content="Museu digital autoral que apresenta fatos sobre a história e cultura afro-brasileira."
+    />
+    <!-- Bootstrap 5 CDN -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <nav
+      class="navbar navbar-expand-lg navbar-dark"
+      style="background-color: #682d2d"
+    >
+      <div class="container">
+        <a
+          class="navbar-brand d-flex align-items-center"
+          href="index.html"
+          title="Página Inicial"
+        >
+          <img
+            src="img/logo.png"
+            alt="Logo Museu Digital"
+            width="60"
+            height="60"
+            class="me-4"
+          />
+          <div class="d-flex flex-column lh-sm">
+            <span class="fw-bold">Museu Afro Digital</span>
+            <small style="font-size: 0.75rem">Memória Afro-brasileira</small>
+          </div>
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navmenu"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div id="navmenu" class="collapse navbar-collapse">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="#sobre">Sobre</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#timeline">Linha do Tempo</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#artigo">Artigo</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <header
+      class="py-5 text-white"
+      style="
+        background-image: linear-gradient(#682d2d, #ffffff);
+        background-size: cover;
+      "
+    >
+      <div class="container text-center">
+        <h1 class="display-5 fw-bold">Memória, resistência e educação</h1>
+        <p class="lead">
+          Preservando e divulgando a história e cultura afro-brasileira
+        </p>
+      </div>
+    </header>
+    <main class="container my-5">
+      <section id="sobre" class="mb-5">
+        <div class="row align-items-center">
+          <div class="col-md-6">
+            <h2>Sobre o projeto</h2>
+            <p>
+              Este projeto autoral foi realizado para a disciplina de
+              <strong> Desenvolvimento para Internet I</strong>.
+            </p>
+            <p>
+              Nele se encontra a linha do tempo da história afro-brasileira,
+              para relembrarmos.
+            </p>
+          </div>
+          <div class="col-md-6">
+            <img
+              src="img/about.jpg"
+              alt="Imagem representativa de preservação de memória"
+              class="img-fluid rounded shadow-sm"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section id="timeline" class="mb-5">
+        <h2 class="mb-4">Linha do tempo — marcos históricos</h2>
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-date">1500 — 1800</div>
+            <div class="timeline-content">
+              <h5>Tráfico transatlântico</h5>
+              <p>
+                Período de captura e deslocamento forçado de povos africanos
+                para o Brasil, com impactos demográficos e culturais profundos.
+              </p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-date">1888</div>
+            <div class="timeline-content">
+              <h5>Abolição da escravidão</h5>
+              <p>
+                Lei Áurea (1888) — fim legal da escravidão, seguido por
+                processos de exclusão e resistência das populações negras.
+              </p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-date">2003</div>
+            <div class="timeline-content">
+              <h5>Lei 10.639/2003</h5>
+              <p>
+                Obrigatoriedade do ensino da história e cultura afro-brasileira
+                nas escolas brasileiras — base para o surgimento de iniciativas
+                educativas digitais.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="artigo" class="mt-4">
+        <h3>Visualização do Artigo</h3>
+
+        <div class="ratio ratio-16x9">
+          <iframe src="artigo.pdf" title="PDF" style="border: 0"> </iframe>
+        </div>
+      </section>
+    </main>
+    <footer class="bg-dark text-white py-4">
+      <div class="container text-center small">
+        <div>Feito por: Cláudia Maria Prudente dos Santos</div>
+        <div class="mt-2">
+          <a href="https://github.com/clauprudente/Afro" class="link-light"
+            >Repositório</a
+          >
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
